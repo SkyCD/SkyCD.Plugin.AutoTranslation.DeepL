@@ -1,0 +1,38 @@
+window:
+  options:
+    method: Method
+    auto_translators: Auto Translators
+    api_key: API key
+    deepl:
+      free: Create a free DeepL account, then copy your API key from the DeepL API keys page in your account. The Free plan has a monthly character limit and needs no billing details.
+      pro: Subscribe to DeepL API Pro, a paid plan billed per character, then copy your API key from the DeepL API keys page in your account.
+      link: Open DeepL API keys
+    test:
+      button: Test
+      hint: The test sends a short sample translation request, which may use your provider quota or incur charges.
+      action: Testing the translation provider…
+dialog:
+  test:
+message:
+  test:
+    succeeded: The provider translated the sample successfully.
+    missing_key: Enter an API key to test this provider.
+    rejected: The provider rejected the request. Check the API key, account permissions, and region if required.
+    quota: The provider reported a usage or rate limit. Check your quota or try again later.
+    network: Could not reach the provider. Check your network connection and try again.
+    timeout: The test timed out. Check your connection or try again later.
+    failed: The provider did not return a usable translation. Check its configuration and service status, then try again.
+
+exceptions:
+  sky_cd:
+    plugin:
+      auto_translation:
+        deep_l:
+          exceptions:
+            translation_empty_result_exception: "The translation service returned an empty result."
+            translation_missing_api_key_exception: "Enter an API key for the selected provider in Options → Auto Translators."
+            translation_service_failure_exception: "The translation service request did not complete successfully."
+            translation_timeout_exception: "The translation service did not respond within the time limit."
+            translation_unexpected_result_count_exception: "The translation service returned an unexpected number of results."
+            translation_unsupported_target_language_exception: "The selected translation service does not support the target language."
+            translation_value_size_limit_exception: "A value exceeds the selected translation service’s request limit."
