@@ -1,4 +1,4 @@
-using SkyCD.SDK.Services;
+using SkyCD.SDK.Localization;
 using SkyCD.Plugin.AutoTranslation.DeepL.Configuration;
 using SkyCD.Plugin.AutoTranslation.DeepL.Exceptions;
 using SkyCD.UI.Localization;
@@ -9,11 +9,10 @@ using System.Threading;
 using System.Threading.Tasks;
 using Avalonia.Controls;
 using Avalonia.Headless.XUnit;
-using SkyCD.SDK.Capabilities.AutoTranslation;
-using SkyCD.SDK.Capabilities.Configuration;
+using SkyCD.SDK.Localization.AutomaticTranslation;
+using SkyCD.SDK.UI.Configuration;
 using SkyCD.TestSupport;
 using SkyCD.Plugin.AutoTranslation.DeepL.Models;
-using SkyCD.SDK.Localization;
 using Xunit;
 
 namespace SkyCD.Plugin.AutoTranslation.DeepL.Tests;
